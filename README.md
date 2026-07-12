@@ -1,1 +1,1 @@
-# for_you
+Upload these files to GitHub Pages or Vercel. Replace music.mp3 with a royalty-free instrumental birthday song.
